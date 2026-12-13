@@ -291,4 +291,4 @@ the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See
 
 It is built with [JUCE](https://juce.com), used under the same licence.
 
-An ALG SOFTWARE® project.
+ALG SOFTWARE® is a registered trademark of Simon Moscrop.
