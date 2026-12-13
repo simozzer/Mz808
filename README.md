@@ -290,3 +290,5 @@ the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See
 [LICENSE](LICENSE) for the full terms.
 
 It is built with [JUCE](https://juce.com), used under the same licence.
+
+An ALG SOFTWARE® project.
